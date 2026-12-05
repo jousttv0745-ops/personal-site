@@ -5,9 +5,38 @@
   "headingMuted": "Experience",
   "experience": [
     {
+      "role": "軟體產品經理",
+      "company": "宏碁（Acer）",
+      "period": "2026.09 — 現在",
+      "groups": [
+        {
+          "label": "AI 軟體產品策略與需求定義",
+          "items": [
+            "負責 Agentic AI 軟體的產品需求與規格，拆解競品 AI PC 的產品分層與情境矩陣，提出自家產品線的情境架構與缺口，並依 AI 相關法規與隱私政策建立需求文件標準。",
+            "建立產品推薦邏輯，將軟體需求規格對應至商城在售機型，定義相容分級與排序規則，串聯軟硬體導購。"
+          ]
+        },
+        {
+          "label": "競品洞察與上市敘事",
+          "items": [
+            "主導 AI 軟體(Acer Intelligence Space)官網改版提案：以版面、素材、敘事三維度比較 4 大品牌，量化畫面占比與導購比例，提出三階段 Milestone 路線。",
+            "能站在硬體 PM、RD、行銷、IT 之間轉譯需求、追問缺口，並用清楚的進度溝通推動決策，將 Agentic AI 轉譯為一般使用者與行銷團隊能理解的情境敘事，並對齊全球行銷團隊的上市文案。"
+          ]
+        },
+        {
+          "label": "AI 驅動的行銷營運專案",
+          "items": [
+            "依據產品 roadmap 歸納產品分類規則與分析文案生成規則，將PM與資深行銷人員的隱性經驗模組化，搭建AI行銷素材產製及競品分析的營運框架。",
+            "獨立建置 500+ 支廣告片庫與產品文案圖庫，作為團隊與 AI 共用的創意資料基礎。",
+            "設計「定義 → 委派 → 驗證 → 沉澱」的 AI 協作方法論，能獨立完成內部溝通的產品行銷情境影片，將影片產製流程封裝為多個可重用 Skill，供同事直接使用。"
+          ]
+        }
+      ]
+    },
+    {
       "role": "數據產品經理",
       "company": "聯利媒體（TVBS）",
-      "period": "2025.07 — 現在",
+      "period": "2025.07 — 2026.08",
       "groups": [
         {
           "label": "數據基礎建設 & CDP 治理",
@@ -94,13 +123,18 @@
         "ETL Pipeline",
         "Taxonomy Design",
         "Figma",
-        "Claude Code",
-        "Codex"
+        "Claude Code / Codex（多代理協作）",
+        "Prompt Engineering",
+        "AI 影像與影片生成（Seedance）",
+        "FFmpeg"
       ]
     },
     {
       "category": "Strategic",
       "items": [
+        "AI Product Strategy",
+        "Agentic Workflow Design",
+        "Competitive Benchmarking",
         "Strategic Operations",
         "Audience Intelligence",
         "Stakeholder Management",
@@ -108,8 +142,7 @@
         "Cross-Functional Alignment",
         "Operational Framework Design",
         "Commercial Narrative",
-        "Problem Framing",
-        "Public Communication"
+        "Problem Framing"
       ]
     }
   ]

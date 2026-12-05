@@ -5,9 +5,38 @@
   "headingMuted": "",
   "experience": [
     {
+      "role": "Software Product Manager",
+      "company": "Acer",
+      "period": "2026.09 — Present",
+      "groups": [
+        {
+          "label": "AI Software Product Strategy & Requirements",
+          "items": [
+            "Own product requirements and specifications for agentic AI software; mapped competitors' AI PC tiers and scenario matrices to define Acer's scenario architecture and gaps, and set documentation standards aligned with AI regulations and privacy policy.",
+            "Built a product recommendation logic that maps software requirements to in-store models through compatibility tiers and ranking rules, connecting software value to hardware sales."
+          ]
+        },
+        {
+          "label": "Competitive Insight & Launch Narrative",
+          "items": [
+            "Led the landing-page renewal proposal for Acer Intelligence Space: benchmarked 4 leading brands on layout, assets and narrative, quantified visual share and conversion paths, and defined a three-milestone roadmap.",
+            "Bridged hardware PM, R&D, marketing and IT by translating needs, surfacing gaps and driving decisions through clear progress updates; turned agentic AI into scenario stories users and marketers understand, aligned with global launch messaging."
+          ]
+        },
+        {
+          "label": "AI-Driven Marketing Operations",
+          "items": [
+            "Derived product taxonomy and copy-generation rules from the product roadmap, codifying the tacit know-how of PMs and senior marketers into an AI framework for marketing asset production and competitive analysis.",
+            "Independently built a library of 500+ ad videos and product copy visuals as a shared creative foundation for the team and AI agents.",
+            "Designed a define → delegate → verify → codify method for working with AI; independently produced product scenario videos for internal communication and packaged the video workflow into reusable Skills for teammates."
+          ]
+        }
+      ]
+    },
+    {
       "role": "Data Product Manager",
       "company": "TVBS Media",
-      "period": "2025.07 — Present",
+      "period": "2025.07 — 2026.08",
       "groups": [
         {
           "label": "Audience Infrastructure & CDP Governance",
@@ -84,11 +113,36 @@
   "skills": [
     {
       "category": "Technical",
-      "items": ["GA4", "Looker Studio", "CDP (mParticle)", "BigQuery SQL", "n8n", "ETL Pipelines", "Taxonomy Design", "Figma", "Claude Code"]
+      "items": [
+        "GA4",
+        "Looker Studio",
+        "CDP (mParticle)",
+        "BigQuery SQL",
+        "n8n",
+        "ETL Pipelines",
+        "Taxonomy Design",
+        "Figma",
+        "Claude Code / Codex (Multi-agent)",
+        "Prompt Engineering",
+        "AI Image & Video Generation (Seedance)",
+        "FFmpeg"
+      ]
     },
     {
       "category": "Strategic",
-      "items": ["Strategic Operations", "Audience Intelligence", "Stakeholder Management", "Data Product Strategy", "Cross-Functional Alignment", "Operational Framework Design", "Commercial Narrative", "Problem Framing", "Public Communication"]
+      "items": [
+        "AI Product Strategy",
+        "Agentic Workflow Design",
+        "Competitive Benchmarking",
+        "Strategic Operations",
+        "Audience Intelligence",
+        "Stakeholder Management",
+        "Data Product Strategy",
+        "Cross-Functional Alignment",
+        "Operational Framework Design",
+        "Commercial Narrative",
+        "Problem Framing"
+      ]
     }
   ]
 }
