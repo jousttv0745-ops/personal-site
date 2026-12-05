@@ -8,6 +8,37 @@
   "toolsLabel": "Tools / Stack",
   "projects": [
     {
+      "id": "agentic-video",
+      "order": 0,
+      "featured": true,
+      "status": "published",
+      "role": "Owner",
+      "category": "Process Design",
+      "title": "Agentic AI Video Production Workflow",
+      "summary": "Built an AI-agent-driven, human-governed workflow for marketing video production at Acer. Using Claude Code and Codex, I first built three reference libraries: a 500+ ad video library tagged by KSP and style, opening cards that give the team a shared vocabulary for camera, titles, light and color, and a space library that keeps recurring scenes consistent. From product KSPs, AI drafts script variants and wireframe storyboards; once a direction is chosen, keyframes, continuity sheets and Blender white models lock consistency before Seedance generates the video in segments, and FFmpeg and Suno finish the edit. Every video passes a quality gate on product look, specs and brand tone, and anything that misses goes back for fixes and regeneration.",
+      "outcomes": [
+        "Independently produced product scenario videos for internal communication",
+        "Built a 500+ ad video library plus opening-card and space libraries as a shared creative base for the team and AI",
+        "Packaged the workflow into reusable Skills that teammates apply directly"
+      ],
+      "tools": [
+        "Claude",
+        "Claude Code",
+        "Codex",
+        "Seedance",
+        "Blender",
+        "FFmpeg",
+        "Suno"
+      ],
+      "images": [
+        {
+          "src": "/uploads/acer-agentic-video-workflow-en.png",
+          "alt": "Agentic video production workflow for Acer AI marketing",
+          "caption": "From library references and storyboards to segmented generation, post-production and reusable Skills"
+        }
+      ]
+    },
+    {
       "outcomes": [
         "Ops time cut by 60%",
         "Adopted by more than 2 departments"
