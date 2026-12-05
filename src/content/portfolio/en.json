@@ -15,10 +15,9 @@
       "role": "Owner",
       "category": "Process Design",
       "title": "Agentic AI Video Production Workflow",
-      "summary": "Built an AI-agent-driven, human-governed workflow for marketing video production at Acer. Using Claude Code and Codex, I first built three reference libraries: a 500+ ad video library tagged by KSP and style, opening cards that give the team a shared vocabulary for camera, titles, light and color, and a space library that keeps recurring scenes consistent. From product KSPs, AI drafts script variants and wireframe storyboards; once a direction is chosen, keyframes, continuity sheets and Blender white models lock consistency before Seedance generates the video in segments, and FFmpeg and Suno finish the edit. Every video passes a quality gate on product look, specs and brand tone, and anything that misses goes back for fixes and regeneration.",
+      "summary": "At Acer, I built an AI-agent-driven, human-governed workflow for marketing video production. Using Claude Code and Codex, I first built three reference libraries (a 500+ ad video library, opening cards and a space library) as searchable grounds for creative work. AI drafts scripts and storyboards from product KSPs; once a direction is chosen, keyframes, continuity sheets and Blender white models lock consistency, Seedance generates the video in segments, and FFmpeg and Suno finish the edit. Every video must pass a quality gate on product look, specs and brand tone.",
       "outcomes": [
-        "Independently produced product scenario videos for internal communication",
-        "Built a 500+ ad video library plus opening-card and space libraries as a shared creative base for the team and AI",
+        "Built a 500+ ad video library plus opening-card and space libraries as a shared creative base for the team and AI, and independently produced product scenario videos for internal communication",
         "Packaged the workflow into reusable Skills that teammates apply directly"
       ],
       "tools": [
